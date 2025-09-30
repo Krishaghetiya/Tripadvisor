@@ -1,0 +1,849 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 500;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    border-bottom: 1px solid #F2F2F2;
+    background-color: white;
+}
+
+.logo img{
+width: 188px;
+margin-top: 10px;
+margin-left: 150px;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    margin-left: 150px;
+    
+}
+
+.nav li a{
+    text-decoration: none;
+    padding: 10px 16px;
+    color: black;
+}
+
+.nav li{
+    list-style-type: none;
+}
+
+.search{
+    display: flex; 
+    margin-left: 140px; 
+    margin-right: 10px;
+    padding-left: 7px;
+    padding-right: 7px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    align-items: center;
+}
+
+.svg{
+    border-right: 1px solid #F2F2F2;
+    padding-right: 10px;
+    margin-top: 20px;
+}
+
+.INR{
+     padding-left: 10px;
+    padding-top: 25px;
+}
+
+.profile img{
+    border-radius: 50px;
+    height:48px;
+    width: 48px;
+    align-items: center;
+    margin-left: 5px;
+    margin-top: 9px;
+}
+
+.profile img:hover{
+    opacity: 0.7;
+}
+
+.search:hover{
+    background-color:#F2F2F2;
+    border-radius: 30px;
+}
+
+.nav li a:hover{
+    background-color: #F2F2F2;
+    border-radius: 35px;
+}
+
+.forums:hover{
+    text-decoration: underline;
+}
+
+.TEXT h1{
+    font-size: 54px;
+    font-weight: 800;
+    line-height: 65px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.header-2{
+    margin-top: 40px;
+    padding: 0px 240px;
+}
+
+.header-2 ul{
+    display: flex;
+    padding-left: 10px;
+}
+
+.header-2 ul li{
+    list-style: none;
+    padding-left: 30px;
+
+}
+
+.header-2 a{
+    text-decoration: none;
+    border: none;
+    margin-top: -16px;
+    background-color: white;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 500;
+    color: black;
+    padding-top: 15px;
+}
+
+.header-2 ul li svg:hover{
+    fill: #545454;
+}
+
+.header-2 a:hover{
+    color: #545454;
+    padding-bottom: 5px;
+    border-bottom-style: solid;
+}
+
+.header-2 ul li svg:hover{
+    color: #545454;
+}
+
+.TEXTAREA{
+    display: flex;
+    padding-left: 10px;
+    border: 2px solid #F2F2F2;
+    border-radius: 40px;
+    margin-left: 290px;
+    margin-right: 250px;
+    box-shadow:#F2F2F2;
+    margin-top: 30px;
+
+}
+
+.textarea{
+    display: flex;
+    align-items: center;
+}
+
+.textarea input{
+    padding-top: 20px;
+    /* padding-right: 40px; */
+    width: 200px;
+    padding-left: 10px;
+}
+
+button{
+    border:none ;
+    background-color:#34E0A1;
+    padding: 22px;
+    margin: 5px;
+    border-radius: 30px;
+    margin-left: 470px;
+}
+
+button:hover{
+    opacity: 0.6;
+}
+
+.aiimage{
+    background-image: url('https://static.tacdn.com/img2/trips/home-gai-entry-gateway-dv.jpg');
+    height: 400px;
+    width: 1000px;
+    background-size:contain;
+    background-repeat: no-repeat;
+    margin-left: 140px;
+    margin-top: 20px;
+    padding-left: 100px;
+    padding-top: 50px;
+}
+#beta{
+    text-transform: uppercase;
+    background-color: white;
+    color: black;
+    padding:4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 14px;
+    /* margin: 10px; */
+}
+
+.aitext{
+    display: flex;
+    color: white;
+    
+}
+
+.aitext p{
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    margin: 10px;
+}
+
+.aiimage h1{
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 56px;
+    color: white;
+    margin-right: 100px;
+}
+
+.aiimage h2{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+    color: white;
+    margin-top: 10px;
+}
+
+.trybtn{
+    color: white;
+    margin-top: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    margin-right:900px;
+    padding: 5px;
+    
+       
+}
+
+.trybtn a {
+    color: white;
+    text-decoration: none;
+    color: rgb(48, 29, 73);
+    margin-top: 5px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+.trybtn:hover{
+    background-color: #78648A;
+    color: rgb(48, 29, 73);
+}
+
+
+.box-main{
+    background-color: #F2ECF9;
+    height: 195px;
+    width: 1160px;
+    margin-left: 80px;
+    margin-top: 50px;
+    display: flex;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.box-main img{
+    object-fit: cover;
+    object-position: center;
+    height: 160px;
+    width: 160px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 12px;
+    transform: rotate(-4deg);
+}
+
+.part{
+    padding-left: 70px;
+    padding-top: 35px;
+}
+
+.part h2{
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 24px;
+    padding-bottom: 10px;
+}
+
+.expo{
+    display: flex;
+    align-items: center;
+}
+
+.expo h4{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.expo a{
+    text-decoration: none;
+    background-color: white;
+    border: 1px solid #262626;
+    border-radius: 30px;
+    margin-left: 100px;
+    color: #252525;
+    font-weight: 600;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 25px;
+    width: 200px;
+    margin-right: 20px;
+}
+
+.expo a:hover{
+    background-color: black;
+    color: white;
+}
+
+
+  
+  .container {
+    background-color: #f9f9f9;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .subtext {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 30px;
+  }
+  
+  .grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 250px;
+    text-align: center;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 230px;
+    object-fit:cover;
+    display: flex;
+  }
+  
+  .card h3 {
+    font-size: 18px;
+    margin: 15px 0;
+    display: flex;
+    text-align: center;
+  }
+  
+.card:hover{
+    opacity: 0.8;
+}
+
+
+.inspiration-section {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .inspiration-section h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .guidance {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 30px;
+  }
+  
+  .inspiration-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .travel-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 300px;
+    text-align: left;
+  }
+  
+  .travel-card:hover {
+    opacity: 0.8;
+  }
+  
+  .travel-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .travel-info {
+    padding: 15px;
+  }
+  
+  .creator-name {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 10px;
+  }
+  
+  .travel-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .travel-meta {
+    display: flex;
+    align-items: center;
+    color: #555;
+  }
+  
+  .items-count {
+    font-size: 14px;
+  }
+  
+  .recommend-section {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .recommend-section h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .more-activities {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 30px;
+  }
+  
+  .activity-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .activity-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 280px;
+    text-align: left;
+  }
+  
+  .activity-card:hover {
+    opacity: 0.7;
+  }
+  
+  .activity-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .activity-info {
+    padding: 15px;
+  }
+  
+  .activity-title {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .activity-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .rating {
+    display: flex;
+    gap: 5px; /* Space between each circle */
+  }
+  
+  .rating span {
+    display: flex;
+    width: 10px;
+    height: 10px;
+    background-color: #28a745;
+    border-radius: 50%;
+  }
+  
+  .reviews {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .Container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.Card {
+    background-color: white;
+    border-radius: 10px;
+    width: 22%;
+    /* text-align: center; */
+}
+
+.Card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+h3 {
+    font-size: 1.1em;
+    margin: 15px 0;
+}
+
+.rating {
+    display: flex;
+    gap: 5px; /* Space between each circle */
+  }
+  
+  .rating span {
+    display: flex;
+    width: 10px;
+    height: 10px;
+    background-color: #28a745;
+    border-radius: 50%;
+  }
+.rating p {
+    margin: 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #333;
+}
+
+.Card:hover{
+    opacity: 0.8;
+}
+
+.section {
+    padding: 20px;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.tile {
+    background-color: white;
+    border-radius: 10px;
+    width: 22%;
+    margin: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.tile img {
+    width: 100%;
+    height: auto;
+}
+
+.tile h3 {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 1.1em;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.tile:hover{
+    opacity: 0.8;
+}
+
+.box-main{
+    background-color: #F2ECF9;
+    height: 195px;
+    width: 1160px;
+    margin-left: 100px;
+    margin-top: 20px;
+    display: flex;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.box-main img{
+    object-fit: cover;
+    object-position: center;
+    height: 160px;
+    width: 160px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 12px;
+}
+
+.part{
+    padding-left: 70px;
+    padding-top: 35px;
+}
+
+.part h1{
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 24px;
+    padding-bottom: 10px;
+}
+
+.explore-section {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.explore-gallery {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.explore-card {
+    background-color: white;
+    border-radius: 10px;
+    width: 30%;
+    margin: 10px;
+    overflow: hidden;
+    position: relative;
+    text-align: left;
+}
+
+.explore-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px 8px 0 0;
+}
+
+.explore-card p {
+    padding: 15px;
+    font-size: 1em;
+    color: #333;
+}
+
+.explore-card:hover{
+    opacity: 0.8;
+}
+
+.COntainer {
+    padding: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.explore-card p:hover{
+    text-decoration: underline;
+}
+
+.Grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.Item {
+    width: 300px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+.Item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.Item h3 {
+    padding: 10px;
+    font-size: 18px;
+}
+
+.Item:hover{
+    opacity: 0.8;
+}
+
+.Awards{
+    background-image: url('https://static.tacdn.com/img2/brand/feed/tc_cards_2024_c04.png');
+    height: 560px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 600px 540px;
+    background-position: right 180px center;
+    background-color: #fff7e1;
+}
+
+.Awards-text{
+    padding:80px;
+}
+
+.Awards-text h1{
+    font-size: 50px;
+    font-weight: 900;
+    line-height: 50px;
+    margin-right: 730px;
+}
+
+.Awards-text h2{
+    font-weight: 400;
+    margin-right: 800px;
+}
+
+.button{
+    background-color: black;
+    height: 35px;
+    width: 130px;
+    padding: 12px 8px 2px 20px ;
+    border-radius: 30px;
+}
+
+.button a{
+    text-decoration: none;
+    color: white;
+}
+
+.button:hover{
+    background-color: #333333;
+}
+
+
+.Box-main{
+    background-color: #F2ECF9;
+    height: 195px;
+    width: 1160px;
+    margin-left: 80px;
+    margin-top: 50px;
+    display: flex;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.Box-main img{
+    object-fit: cover;
+    object-position: center;
+    height: 160px;
+    width: 160px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 12px;
+    transform: rotate(-4deg);
+}
+
+.Part{
+    padding-left: 70px;
+    padding-top: 35px;
+}
+
+.Part h2{
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 24px;
+    padding-bottom: 10px;
+}
+
+.Expo{
+    display: flex;
+    align-items: center;
+}
+
+.Expo h4{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.Expo a{
+    text-decoration: none;
+    background-color: white;
+    border: 1px solid #262626;
+    border-radius: 30px;
+    margin-left: 100px;
+    color: #252525;
+    font-weight: 600;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 25px;
+    width: 100px;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+.Expo a:hover{
+    background-color: black;
+    color: white;
+}
+
+
